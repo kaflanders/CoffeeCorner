@@ -1,14 +1,14 @@
 body {
   font-family: Arial, sans-serif;
   background-color: #f5f0e8;
-  margin: 20px auto;
-  max-width: 1000px;
+  margin: 20px;
 }
 
 h1 {
   color: brown;
   text-align: center;
   border-bottom: 2px solid brown;
+  animation: steam 2s infinite alternate;
 }
 
 h2 {
@@ -32,6 +32,10 @@ a:hover {
   color: brown;
 }
 
+a:focus {
+  outline: 3px solid black;
+}
+
 ul {
   list-style-type: square;
   padding-left: 20px;
@@ -50,19 +54,16 @@ img {
   margin: 20px auto;
 }
 
+header {
+  text-align: center;
+}
+
 nav {
   text-align: center;
   margin-bottom: 20px;
   background-color: #e6d5c3;
   padding: 10px;
-}
-
-a:focus {
-  outline: 3px solid black;
-}
-
-header {
-  text-align: center;
+  border-radius: 10px;
 }
 
 main {
@@ -74,6 +75,57 @@ footer {
   margin-top: 20px;
   padding: 10px;
   background-color: #e6d5c3;
+  border-radius: 10px;
+}
+
+button {
+  background-color: brown;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #5a381e;
+}
+
+@keyframes steam {
+  0% {
+    opacity: 0.6;
+    transform: translateY(0);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(-8px);
+  }
+}
+
+.dark {
+  background-color: #222;
+  color: white;
+}
+
+.dark p,
+.dark li {
+  color: white;
+}
+
+.dark nav,
+.dark footer {
+  background-color: #444;
+}
+
+.dark h1,
+.dark h2 {
+  color: #f5d6a1;
+}
+
+.dark a {
+  color: #ffd27d;
 }
 
 @media (max-width: 768px) {
@@ -90,29 +142,4 @@ footer {
   nav a {
     margin: 5px 0;
   }
-}
-
-a:hover,
-a:focus {
-  color: brown;
-  outline: 3px solid black;
-}
-@keyframes steam {
-  0% {
-    opacity: 0.3;
-    transform: translateY(0);
-  }
-
-  100% {
-    opacity: 1;
-    transform: translateY(-15px);
-  }
-}
-
-h1 {
-  animation: steam 2s infinite alternate;
-}
-.dark {
-  background-color: #222;
-  color: white;
 }
